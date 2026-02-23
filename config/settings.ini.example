@@ -1,0 +1,5 @@
+[discord]
+token=TOKEN
+command_prefix=!
+tracked_roles=1475425376237916264,1475426881825148958
+log_channel=1474614047990349915
